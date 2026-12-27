@@ -1,177 +1,72 @@
-<div align="center">
-
-<img src="assets/readme/hero.gif" width="1200" alt="PIMX PLANNER: a calendar with checked tasks and growing goals" />
-
-**[English](README.md) · [فارسی](README.fa.md)**
-
-</div>
-
 <div dir="rtl">
 
-# 🗓️ PIMX PLANNER
+<!-- PIMX README · PIMX_PLANNER · generated, ink-night theme -->
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLANNER"><img src="assets/pimx-readme/hero.fa.svg" width="100%" alt="PIMX PLANNER: کارها، هدف‌ها، نمره‌ها و دفتر خاطرات، همه یک‌جا."/></a>
+</p>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLANNER"><img src="assets/pimx-readme/btn-x0.fa.svg" height="52" alt="سورس"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
-محیط برنامه‌ریزی شخصی با کارهای روزانه، اهداف، مطالعه، نمره‌ها، یادآوری، دفتر خاطرات و گفتگو. مخزن شامل نسخه‌های React، Node/PostgreSQL، Django و Pages/D1 است.
+<p align="center"><img src="assets/pimx-readme/01-toc.fa.svg" width="100%" alt="فهرست مطالب"/></p>
 
-[GitHub](https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLANNER) · [PIMX / Profile](https://github.com/MOHAMMADREZAABEDINPOOR) · [بنر ثابت](assets/readme/hero.png)
+<p align="center"><img src="assets/pimx-readme/02-story.fa.svg" width="100%" alt="یک سیستم‌عامل شخصی"/></p>
 
-| نمای کلی | جزئیات |
-|:---|:---|
-| 🗓️ تجربه | برنامه وب / تجربه مرورگری |
-| 🧰 فناوری | `React` · `Vite` · `TypeScript` · `Express` |
-| 🌐 زبان راهنما | [English](README.md) · [فارسی](README.fa.md) |
+<p align="center"><img src="assets/pimx-readme/03-tabs.fa.svg" width="100%" alt="سیزده تب، یک نوار کناری"/></p>
 
-[✨ امکانات](#امکانات) · [🚀 شروع کار](#شروع-کار) · [⚙️ تنظیمات](#تنظیمات) · [🌍 استقرار](#استقرار)
+<p align="center"><img src="assets/pimx-readme/04-spotlight.fa.svg" width="100%" alt="این‌جا نوشته، اون‌جا کپی"/></p>
 
----
+<p align="center"><img src="assets/pimx-readme/05-flow.fa.svg" width="100%" alt="یک فرانت، سه بک‌اند"/></p>
 
-<a id="امکانات"></a>
+<p align="center"><img src="assets/pimx-readme/06-spotlight.fa.svg" width="100%" alt="قل Django"/></p>
 
-## ✨ امکانات
+<p align="center"><img src="assets/pimx-readme/07-stack.fa.svg" width="100%" alt="فهرست قطعات"/></p>
 
-| بخش | قابلیت موجود |
-|:---|:---|
-| 🗓️ برنامه‌ریزی | برنامه روزانه، تقویم، اهداف و نمایش پیشرفت |
-| 🌐 تجربه کاربری | بخش مطالعه، تمرین انگلیسی و ثبت نمره |
-| 🗓️ برنامه‌ریزی | خاطرات، یادآوری و رابط دستیار |
-| 🗄️ داده | پیاده‌سازی‌های جایگزین API و ذخیره‌سازی |
+<p align="center"><img src="assets/pimx-readme/08-config.fa.svg" width="100%" alt="تنظیمات، فقط با نام"/></p>
 
-<a id="پشته-فنی"></a>
+<a id="quick-start"></a>
 
-## 🧰 پشته فنی
-
-| ابزار | نسخه یا منبع |
-|---|---|
-| React | `^19.2.0` |
-| Vite | `^6.2.0` |
-| TypeScript | `~5.8.2` |
-| Express | `^4.22.1` |
-
-<a id="شروع-کار"></a>
-
-## 🚀 شروع کار
-
-Node.js 22.12 یا بالاتر و مدیر پکیج مشخص‌شده در package.json. نسخه وابستگی‌ها را مطابق فایل قفل نصب کنید.
+<p align="center"><img src="assets/pimx-readme/09-quick.fa.svg" width="100%" alt="راه‌اندازی"/></p>
 
 <div dir="ltr">
 
-```bash
+```sh
 git clone https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_PLANNER.git
 cd PIMX_PLANNER
-
 npm ci
 npm run dev
 ```
 
 </div>
 
-<a id="تنظیمات"></a>
+<p align="center"><img src="assets/pimx-readme/10-commands.fa.svg" width="100%" alt="اسکریپت‌های npm"/></p>
 
-## ⚙️ تنظیمات
+<p align="center"><img src="assets/pimx-readme/11-tree.fa.svg" width="100%" alt="نقشه‌ی ریپو"/></p>
 
-کلیدهای زیر از فایل نمونه یا کد استخراج شده‌اند؛ همه الزاماً اجباری نیستند. مقدار و پیش‌فرض را در همان فایل بررسی و اسرار را فقط در محیط محلی یا هاست تنظیم کنید.
+<p align="center"><img src="assets/pimx-readme/12-privacy.fa.svg" width="100%" alt="قبل از این‌که بهش تکیه کنی"/></p>
 
-| نام | کاربرد |
-|---|---|
-| `API_KEY` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `DATABASE_URL` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `GEMINI_API_KEY` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `PG_CONNECTION_STRING` | اعتبارنامه یا اتصال؛ خصوصی نگه دارید |
-| `PORT` | تنظیم برنامه؛ تعریف را در منبع بررسی کنید |
-| `VITE_API_BASE_URL` | تنظیم عمومی مرورگر؛ برای اسرار مناسب نیست |
+<p align="center"><img src="assets/pimx-readme/13-faq.fa.svg" width="100%" alt="یادداشت‌های حاشیه"/></p>
 
-اتصال‌های میزبانی: `DB`.
+<p align="center"><img src="assets/pimx-readme/14-timeline.fa.svg" width="100%" alt="از اولین کامیت تا امروز"/></p>
 
-<a id="استفاده"></a>
+<p align="center"><img src="assets/pimx-readme/15-activity.fa.svg" width="100%" alt="دفتر کار خود برنامه‌ریز"/></p>
 
-## 🎯 استفاده
+<p align="center"><img src="assets/pimx-readme/16-related.fa.svg" width="100%" alt="روی همون قفسه"/></p>
 
-برای رابط `npm run dev` را اجرا کنید. برای ذخیره وضعیت یک بک‌اند انتخاب و آدرس API را تنظیم کنید. مسیر Node/PostgreSQL در server/index.cjs و مسیر Pages/D1 در functions/api/state.ts است.
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_STUDY"><img src="assets/pimx-readme/btn-rel0.fa.svg" height="46" alt="PIMX STUDY"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMXDASH"><img src="assets/pimx-readme/btn-rel1.fa.svg" height="46" alt="PIMX DASH"/></a>
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR/PIMX_AGENT"><img src="assets/pimx-readme/btn-rel2.fa.svg" height="46" alt="PIMX AGENT"/></a>
+</p>
 
-<a id="ساختار-پروژه"></a>
+<p align="center"><img src="assets/pimx-readme/17-credits.fa.svg" width="100%" alt="ساخته‌شده از"/></p>
 
-## 🗂️ ساختار پروژه
+<p align="center"><a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/footer.fa.svg" width="100%" alt="بخشی از خانواده‌ی PIMX"/></a></p>
 
-| مسیر | نقش |
-|---|---|
-| [`assets/`](assets/) | فایل برند، رسانه و README |
-| [`components/`](components/) | اجزای قابل استفاده مجدد رابط |
-| [`functions/`](functions/) | توابع API میزبانی |
-| [`scripts/`](scripts/) | ابزار توسعه و نگهداری |
-| [`server/`](server/) | پیاده‌سازی سرور |
-| [`templates/`](templates/) | قالب سمت سرور |
-| [`index.html`](index.html) | فایل ورودی یا تنظیم پروژه |
-| [`manage.py`](manage.py) | فایل ورودی یا تنظیم پروژه |
-| [`metadata.json`](metadata.json) | فایل ورودی یا تنظیم پروژه |
-| [`package.json`](package.json) | فایل ورودی یا تنظیم پروژه |
-| [`tsconfig.json`](tsconfig.json) | فایل ورودی یا تنظیم پروژه |
-| [`wrangler.toml`](wrangler.toml) | فایل ورودی یا تنظیم پروژه |
-
-<a id="فرمان‌ها-و-بررسی"></a>
-
-## 🧪 فرمان‌ها و بررسی
-
-| فرمان | کاربرد |
-|:---|:---|
-| `npm run dev` | 🧑‍💻 سرور توسعه |
-| `npm run build` | 📦 ساخت نسخه انتشار |
-| `npm run preview` | 👀 پیش‌نمایش خروجی |
-| `npm run start` | ▶️ سرور برنامه |
-
-<div dir="ltr">
-
-```bash
-npm run dev
-npm run build
-npm run preview
-npm run start
-```
-
-</div>
-
-این‌ها فرمان‌های موجود در package.json هستند؛ فهرست بالا گزارش اجرای آزمون نیست. فرمان تست ممکن است مرورگر، سرویس یا دیتابیس آماده بخواهد.
-
-<a id="استقرار"></a>
-
-## 🌍 استقرار
-
-خروجی build را مطابق معماری منتشر کنید: پروژه دارای server به فرایند Node نیاز دارد؛ رابط Vite استاتیک می‌تواند از dist میزبانی شود. توابع Pages، KV یا D1 به تنظیم مستقل نیاز دارند.
-
-<a id="محدودیت‌ها"></a>
-
-## 📌 محدودیت‌ها
-
-اسکریپت npm با نام `api` تنظیم اتصال مخصوص توسعه دارد؛ آن را برای محیط خود تغییر دهید. اجرای فرانت‌اند به معنی تأیید یا استقرار همه نسخه‌های بک‌اند نیست.
-
-<a id="رفع-مشکل"></a>
-
-## 🛠️ رفع مشکل
-
-- پکیج غایب: وابستگی را با مدیر پکیج پروژه نصب کنید.
-- خطای API یا شبکه: آدرس، سرویس و اتصال میزبانی را بررسی کنید.
-- فایل قدیمی: در صورت وجود اسکریپت ساخت، build و کش مرورگر را تازه کنید.
-
-<a id="مشارکت"></a>
-
-## 🤝 مشارکت
-
-برای تغییر، شاخه مستقل بسازید، رفتار فعلی را بررسی کنید و توضیح روشن همراه تغییر بفرستید. اطلاعات خصوصی، خروجی build و دیتابیس محلی را commit نکنید.
-
-<a id="مجوز"></a>
-
-## 📄 مجوز
-
-فایل مجوز در این نسخه موجود نیست. نمایش عمومی کد به‌تنهایی مجوز استفاده مجدد نیست؛ برای شرایط استفاده با مالک مخزن هماهنگ کنید.
-
----
-
-ساخته‌شده در مجموعه **PIMX** · مستندات فارسی و انگلیسی.
-
----
-
-<div align="center">
-
-🗓️ **PIMX PLANNER** · [English](README.md) · [فارسی](README.fa.md)
-
-</div>
+<p align="center">
+  <a href="https://github.com/MOHAMMADREZAABEDINPOOR"><img src="assets/pimx-readme/btn-profile.fa.svg" height="52" alt="PIMX"/></a>
+  <a href="README.md"><img src="assets/pimx-readme/btn-lang.fa.svg" height="52" alt="ENGLISH"/></a>
+</p>
 
 </div>
